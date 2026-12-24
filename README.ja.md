@@ -14,6 +14,13 @@
 
 ## 使い方
 
+`Cargo.toml` に次の行を足す（Rust 1.85 以降）。
+
+```toml
+[dependencies]
+laminar-hull-sdm = { git = "https://github.com/yohakucraft/laminar-hull-sdm", tag = "v0.1.0" }
+```
+
 ```rust
 use laminar_hull_sdm::{Converter, Error, Hull, Interpolator, Settings, Shaper, Stage};
 

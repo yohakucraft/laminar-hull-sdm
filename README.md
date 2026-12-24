@@ -14,6 +14,13 @@ No interpolation filter presets are bundled; you pass in your own FIR stages.
 
 ## Use
 
+Add this to `Cargo.toml` (Rust 1.85 or later):
+
+```toml
+[dependencies]
+laminar-hull-sdm = { git = "https://github.com/yohakucraft/laminar-hull-sdm", tag = "v0.1.0" }
+```
+
 ```rust
 use laminar_hull_sdm::{Converter, Error, Hull, Interpolator, Settings, Shaper, Stage};
 
