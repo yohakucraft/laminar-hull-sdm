@@ -57,7 +57,7 @@ cargo run --release --example wav_to_dsf -- input.wav output.dsf
 
 Quantizing to 1 bit leaves an error $e_n$ at every step. An error-feedback loop adds weighted past errors to the next input $u_n$ and takes the sign, with triangular dither $d_n$ added just before the quantizer:
 
-$$v_n = u_n + \sum_k h_k\,e_{n-k}, \qquad b_n = \mathrm{sign}(v_n + d_n), \qquad e_n = v_n - b_n$$
+$$v_n = u_n + \sum_k h_k e_{n-k}, \qquad b_n = \mathrm{sign}(v_n + d_n), \qquad e_n = v_n - b_n$$
 
 If peak dither is at most $D$ and every past error satisfied $|e_{n-k}| \le 1+D$, then
 

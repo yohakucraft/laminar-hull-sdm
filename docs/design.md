@@ -8,7 +8,7 @@ The README shows that if past errors stay within $1+D$ and $|v_n| \le 2+D$, the 
 
 Requiring $\sum_k h_k = 1$ puts a spectral zero at 0 Hz. The L1 bound then simplifies to a budget on the negative weights alone: to accept inputs up to amplitude $A$, the magnitudes of the negative weights may sum to at most
 
-$$\frac{1-A}{2\,(1+D)}.$$
+$$\frac{1-A}{2(1+D)}.$$
 
 High input levels leave very little budget, and at $A=1$ none at all.
 
@@ -20,7 +20,7 @@ Because the bound assumes the worst possible error history on every sample, it i
 
 In-band noise power is quadratic in the weights while the negative-weight budget is linear. The solver maintains a small active set of tap delays, solves the constrained least-squares problem over that set, drops any tap whose weight crosses zero, and adds the unused delay with the steepest negative gradient, stopping once the duality gap falls within tolerance.
 
-- **Basis of $1-z^{-k}$ differences.** When the weights sum to 1, $1-H(z) = \sum_k h_k\,(1-z^{-k})$. Every basis term is already small at low frequencies, so less precision is lost to cancellation.
+- **Basis of $1-z^{-k}$ differences.** When the weights sum to 1, $1-H(z) = \sum_k h_k(1-z^{-k})$. Every basis term is already small at low frequencies, so less precision is lost to cancellation.
 - **Quantized weights.** Final weights are rounded to multiples of $2^{-40}$ so they sum to 1.0 exactly without exceeding the L1 budget.
 - **Solver floor.** Down to roughly −170 dB of in-band noise, the duality gap confirms that the solution is within 0.2 dB of the global optimum. Below −170 dB, double-precision rounding obscures the gap, and a slightly tighter budget can occasionally land on a quieter rounded filter by chance.
 - **Maximum tap delay.** Long delays pay off mostly at low input levels; by $A = 0.9$, the negative-weight budget is too tight to make much use of distant taps.

@@ -57,7 +57,7 @@ cargo run --release --example wav_to_dsf -- input.wav output.dsf
 
 1 サンプルを 1 ビットに丸めると、毎回大きな量子化誤差 $e_n$ が出る。誤差帰還ループは過去の誤差に重み $h_k$ をかけて次の入力 $u_n$ に足し、微小な三角分布ディザ $d_n$ を加えた符号を出力ビットにする。
 
-$$v_n = u_n + \sum_k h_k\,e_{n-k}, \qquad b_n = \mathrm{sign}(v_n + d_n), \qquad e_n = v_n - b_n$$
+$$v_n = u_n + \sum_k h_k e_{n-k}, \qquad b_n = \mathrm{sign}(v_n + d_n), \qquad e_n = v_n - b_n$$
 
 ディザのピーク振幅を $D$ とし、過去の誤差がすべて $|e_{n-k}| \le 1+D$ に収まっていたとすると、次が成り立つ。
 
