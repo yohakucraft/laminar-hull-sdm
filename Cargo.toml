@@ -1,0 +1,40 @@
+[package]
+name = "laminar-hull-sdm"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Stereo PCM to 1-bit sigma-delta (DSD) conversion with a loop that stays bounded for any input"
+
+# Each bench is a program that prints a table: `cargo bench --bench accuracy`.
+[[bench]]
+name = "accuracy"
+harness = false
+
+[[bench]]
+name = "design"
+harness = false
+
+[[bench]]
+name = "dither"
+harness = false
+
+[[bench]]
+name = "levels"
+harness = false
+
+[[bench]]
+name = "speed"
+harness = false
+
+[lints.rust]
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+# The tests run millions of modulator steps.
+[profile.test]
+opt-level = 2

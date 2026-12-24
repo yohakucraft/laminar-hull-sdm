@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="780" height="430" role="img" aria-labelledby="title desc">
+<title id="title">Noise next to a 1 kHz sine at 2.8224 Mbit/s, by the level of the sine</title>
+<desc id="desc">With the feedback filters alone the noise rises from about −143 dB for small sines to −45 dB at full scale. With two IIR shapers layered on top it stays near −149 dB up to a level of 0.4 and below −126 dB up to 0.65. From 0.75 on both are the same.</desc>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; } .title { font-size: 15px; font-weight: 600; } .note { font-size: 11.5px; fill: #57606a; } .tick { font-size: 11px; fill: #57606a; font-variant-numeric: tabular-nums; }</style>
+<rect x="0.5" y="0.5" width="779" height="429" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24.0" y="31.0" class="title" text-anchor="start">Noise from 0 to 20 kHz next to a 1 kHz sine at 2.8224 Mbit/s (dB)</text>
+<text x="24.0" y="51.0" class="note" text-anchor="start">0 dB is the power of a full-scale sine.</text>
+<line x1="76.0" y1="366.0" x2="744.0" y2="366.0" stroke="#eaeef2"/>
+<text x="66.0" y="370.0" class="tick" text-anchor="end">−160</text>
+<line x1="76.0" y1="317.7" x2="744.0" y2="317.7" stroke="#eaeef2"/>
+<text x="66.0" y="321.7" class="tick" text-anchor="end">−140</text>
+<line x1="76.0" y1="269.3" x2="744.0" y2="269.3" stroke="#eaeef2"/>
+<text x="66.0" y="273.3" class="tick" text-anchor="end">−120</text>
+<line x1="76.0" y1="221.0" x2="744.0" y2="221.0" stroke="#eaeef2"/>
+<text x="66.0" y="225.0" class="tick" text-anchor="end">−100</text>
+<line x1="76.0" y1="172.7" x2="744.0" y2="172.7" stroke="#eaeef2"/>
+<text x="66.0" y="176.7" class="tick" text-anchor="end">−80</text>
+<line x1="76.0" y1="124.3" x2="744.0" y2="124.3" stroke="#eaeef2"/>
+<text x="66.0" y="128.3" class="tick" text-anchor="end">−60</text>
+<line x1="76.0" y1="76.0" x2="744.0" y2="76.0" stroke="#eaeef2"/>
+<text x="66.0" y="80.0" class="tick" text-anchor="end">−40</text>
+<polyline points="92.7,342.1 109.4,341.1 126.1,340.6 142.8,340.9 159.5,340.9 176.2,339.7 192.9,339.2 209.6,339.2 226.3,339.4 243.0,338.7 259.7,338.7 276.4,338.9 293.1,339.7 309.8,339.2 326.5,338.9 343.2,338.9 359.9,318.9 376.6,308.7 393.3,302.4 410.0,297.9 426.7,294.5 443.4,291.3 460.1,289.9 476.8,287.7 493.5,286.0 510.2,284.6 526.9,242.0 543.6,217.6 560.3,202.4 577.0,185.5 593.7,184.0 610.4,181.6 627.1,172.2 643.8,160.8 660.5,157.9 677.2,150.4 693.9,137.4 710.6,129.9 727.3,120.5 744.0,88.3" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="92.7,325.9 109.4,324.9 126.1,325.4 142.8,325.9 159.5,326.4 176.2,326.6 192.9,326.4 209.6,326.4 226.3,314.8 243.0,306.8 259.7,300.8 276.4,295.7 293.1,291.8 309.8,288.9 326.5,285.5 343.2,283.1 359.9,268.4 376.6,259.9 393.3,253.1 410.0,247.3 426.7,243.5 443.4,239.6 460.1,236.0 476.8,234.1 493.5,217.9 510.2,208.2 526.9,199.5 543.6,195.9 560.3,190.3 577.0,185.5 593.7,184.0 610.4,181.6 627.1,172.2 643.8,160.8 660.5,157.9 677.2,150.4 693.9,137.4 710.6,129.9 727.3,120.5 744.0,88.3" fill="none" stroke="#bc4c00" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6,4"/>
+<line x1="92.0" y1="96.0" x2="120.0" y2="96.0" stroke="#bc4c00" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="128.0" y="100.0" class="note" text-anchor="start">feedback filters alone</text>
+<line x1="92.0" y1="116.0" x2="120.0" y2="116.0" stroke="#0969da" stroke-width="2"/>
+<text x="128.0" y="120.0" class="note" text-anchor="start">with two IIR shapers for small inputs</text>
+<line x1="76.0" y1="366.0" x2="744.0" y2="366.0" stroke="#8c959f"/>
+<line x1="76.0" y1="366.0" x2="76.0" y2="371.0" stroke="#8c959f"/>
+<text x="76.0" y="385.0" class="tick" text-anchor="middle">0.0</text>
+<line x1="209.6" y1="366.0" x2="209.6" y2="371.0" stroke="#8c959f"/>
+<text x="209.6" y="385.0" class="tick" text-anchor="middle">0.2</text>
+<line x1="343.2" y1="366.0" x2="343.2" y2="371.0" stroke="#8c959f"/>
+<text x="343.2" y="385.0" class="tick" text-anchor="middle">0.4</text>
+<line x1="476.8" y1="366.0" x2="476.8" y2="371.0" stroke="#8c959f"/>
+<text x="476.8" y="385.0" class="tick" text-anchor="middle">0.6</text>
+<line x1="610.4" y1="366.0" x2="610.4" y2="371.0" stroke="#8c959f"/>
+<text x="610.4" y="385.0" class="tick" text-anchor="middle">0.8</text>
+<line x1="744.0" y1="366.0" x2="744.0" y2="371.0" stroke="#8c959f"/>
+<text x="744.0" y="385.0" class="tick" text-anchor="middle">1.0</text>
+<text x="410.0" y="408.0" class="note" text-anchor="middle">Level of the sine (full scale is 1)</text>
+</svg>
