@@ -89,7 +89,7 @@ impl Guard {
                 above.max(below)
             })
             .fold(0.0, f64::max);
-        (largest > self.ceiling).then(|| self.ceiling / largest)
+        (largest > self.ceiling).then_some(self.ceiling / largest)
     }
 
     fn end_tile(&mut self, out: &mut Vec<[f64; 2]>) {
